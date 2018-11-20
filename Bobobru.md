@@ -1,0 +1,1 @@
+Bobobru is an integrated Booking and Front of House system, designed to reduce no shows and fill restaurants.
